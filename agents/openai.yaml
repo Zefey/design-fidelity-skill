@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Fidelity"
+  short_description: "Recreate design references with measured visual parity"
+  default_prompt: "Use $design-fidelity-skill to implement this design and iterate with same-viewport visual comparisons."
